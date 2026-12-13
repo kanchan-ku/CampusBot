@@ -1,0 +1,19 @@
+                     precision    recall  f1-score   support
+
+  attendance_policy      1.000     0.750     0.857        12
+       certificates      0.889     0.667     0.762        12
+      exam_schedule      1.000     1.000     1.000        12
+        fee_payment      0.909     0.833     0.870        12
+             hostel      0.900     0.750     0.818        12
+         it_support      0.667     1.000     0.800        12
+            library      0.833     0.833     0.833        12
+       out_of_scope      0.833     0.833     0.833        12
+          placement      0.706     1.000     0.828        12
+results_revaluation      0.875     0.583     0.700        12
+        scholarship      1.000     0.917     0.957        12
+          timetable      0.800     1.000     0.889        12
+          transport      0.917     0.917     0.917        12
+
+           accuracy                          0.853       156
+          macro avg      0.871     0.853     0.851       156
+       weighted avg      0.871     0.853     0.851       156

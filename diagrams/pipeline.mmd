@@ -1,0 +1,11 @@
+flowchart TD
+  A["Raw query<br/>'whn is the hal ticket available'"] --> B["Normalise<br/>lowercase, strip punctuation"]
+  B --> C["Tokenise + stop-word filter<br/>'whn hal ticket available'"]
+  C --> D["Light stemming<br/>'whn hal ticket available'"]
+  D --> E1["Word TF-IDF<br/>(unigrams + bigrams)"]
+  D --> E2["Char TF-IDF<br/>(2-5 char n-grams, typo-robust)"]
+  E1 --> F["Concatenate sparse vectors"]
+  E2 --> F
+  F --> G["Logistic Regression<br/>softmax over 13 intents"]
+  G --> H["Top-3 intents + confidence"]
+  H --> I["Select answer / ask to rephrase"]

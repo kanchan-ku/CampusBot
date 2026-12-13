@@ -1,0 +1,8 @@
+flowchart LR
+  S((Student)) --- U1[Ask campus question]
+  S --- U2[View predicted intent and confidence]
+  S --- U3[Rephrase when bot is unsure]
+  A((Admin / Faculty)) --- U4[Add or edit FAQ answers]
+  A --- U5[Add new training utterances]
+  A --- U6[Retrain and evaluate model]
+  U6 -.includes.-> U7[Generate metrics and confusion matrix]

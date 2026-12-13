@@ -1,0 +1,37 @@
+query,true,pred,set
+can I pay at the accounts office with cash,fee_payment,it_support,clean
+when are the final marks going to be published,results_revaluation,out_of_scope,clean
+what is the process to get my paper rechecked,results_revaluation,certificates,clean
+how do you compute CGPA,results_revaluation,placement,clean
+procedure to request condonation for shortage,attendance_policy,it_support,clean
+"I would like to stay on campus, how to apply for accommodation",hostel,it_support,clean
+will I get a fee waiver,scholarship,fee_payment,clean
+procedure to get a TC from the college,certificates,it_support,clean
+I need a letter from college stating I study here for a loan,certificates,placement,clean
+documents required for visa from the college,certificates,placement,clean
+"company wants to verify my degree, whom should they contact",certificates,placement,clean
+where can I park my motorcycle on campus,transport,it_support,clean
+suggest a good book to read on holiday,out_of_scope,library,clean
+"I want to clear my penidng tuuition dues, how do I do that",fee_payment,out_of_scope,noisy
+can I pay at the accounts office with cash,fee_payment,it_support,noisy
+when are the final marks going to be publisehd,results_revaluation,out_of_scope,noisy
+what is the procses to get my paper rechecked,results_revaluation,it_support,noisy
+"my makrs seem too low, can the paper be reviewed",results_revaluation,library,noisy
+three is an error in the grades printted on my resutl,results_revaluation,it_support,noisy
+how do you compute CGPA,results_revaluation,placement,noisy
+procedure to request condonation for shortage,attendance_policy,it_support,noisy
+what if I attend only sixty percent of clases,attendance_policy,timetable,noisy
+submti dctor note for the days I was abset,attendance_policy,timetable,noisy
+"I would like to stay on campus, how to apply for accommodation",hostel,it_support,noisy
+can my parents visit me in the hsotel,hostel,placement,noisy
+does the hstel offer washing machines,hostel,placement,noisy
+nummber of bokos a student can take at one time,library,hostel,noisy
+how can I get a new lbirary card,library,results_revaluation,noisy
+will I get a fee wiver,scholarship,fee_payment,noisy
+how many days does it take to issue the transcritp,certificates,timetable,noisy
+I need a letter from college stating I study here for a loan,certificates,placement,noisy
+documents required for visa from the college,certificates,placement,noisy
+"comany wants to verify my deree, whom should they contact",certificates,it_support,noisy
+how do I get a vehicle parkiing sticker,transport,certificates,noisy
+what is the temperature outisde,out_of_scope,transport,noisy
+suggest a good book to read on holiday,out_of_scope,library,noisy

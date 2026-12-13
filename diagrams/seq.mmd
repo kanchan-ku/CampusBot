@@ -1,0 +1,17 @@
+sequenceDiagram
+  actor S as Student
+  participant W as Web UI (Flask)
+  participant P as Preprocessor
+  participant M as Intent Model
+  participant K as FAQ Knowledge Base
+  S->>W: types question
+  W->>P: POST /ask {q}
+  P->>M: cleaned text
+  M->>M: TF-IDF (word+char) -> LR probabilities
+  alt confidence >= 0.25
+    M->>K: predicted intent
+    K-->>W: answer text
+  else low confidence
+    M-->>W: clarification + top-3 intents
+  end
+  W-->>S: answer, intent, confidence

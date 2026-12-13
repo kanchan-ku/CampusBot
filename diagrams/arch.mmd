@@ -1,0 +1,17 @@
+flowchart LR
+  U([Student / User]) -->|natural-language query| UI[Web UI - Flask / CLI]
+  UI --> PRE
+  subgraph NLP["NLP Engine"]
+    direction TB
+    PRE["Preprocessing<br/>lowercase, tokenise,<br/>stop-word removal, stemming"] --> FE["Feature extraction<br/>word 1-2gram TF-IDF<br/>+ char 2-5gram TF-IDF"]
+    FE --> CLF["Intent classifier<br/>Logistic Regression<br/>(13 intents)"]
+    CLF --> CONF{"confidence<br/>≥ 0.25 ?"}
+  end
+  CONF -- yes --> KB[(FAQ answer<br/>knowledge base)]
+  CONF -- no --> CL["Clarification:<br/>ask to rephrase +<br/>top-3 suggestions"]
+  KB --> RESP[Response builder]
+  CL --> RESP
+  RESP --> UI
+  UI --> U
+  TR[(Training utterances<br/>260 labelled)] -.train.-> FE
+  TR -.train.-> CLF
